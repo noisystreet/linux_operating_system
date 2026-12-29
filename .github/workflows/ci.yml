@@ -45,6 +45,14 @@ jobs:
           print('injected')
           PY
 
+      - name: Enhance SEO
+        uses: noisystreet/noisystreet.github.io/.github/actions/seo@main
+        with:
+          root: 'build/html'
+          base-url: 'https://noisystreet.github.io/linux_operating_system/'
+          site-name: 'Linux 操作系统教程'
+          description: '进程调度、内存管理、文件系统与同步机制，兼含实验代码与内核源码分析。'
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
